@@ -1,0 +1,58 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A couple holding hands walking in a field of flowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1527574096188-b87ba6f23871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3VwbGUlMjBmbG93ZXJzfGVufDB8fHx8MTc3MTA1MTM3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple flowers"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A smiling couple taking a selfie on a mountain top.",
+      "imageUrl": "https://images.unsplash.com/photo-1623556710453-d76c4ea26d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb3VwbGUlMjBzZWxmaWV8ZW58MHx8fHwxNzcwOTQzOTE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple selfie"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A couple cooking together in a sunlit kitchen.",
+      "imageUrl": "https://images.unsplash.com/photo-1576097449798-7c7f90e1248a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3VwbGUlMjBjb29raW5nfGVufDB8fHx8MTc3MTA1MTM3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple cooking"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A close-up of two coffee cups on a cafe table.",
+      "imageUrl": "https://images.unsplash.com/photo-1601758004484-733647916908?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2ZmZWUlMjBkYXRlfGVufDB8fHx8MTc3MTAwNDM1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee date"
+    },
+    {
+      "id": "gallery-4",
+      "description": "A couple laughing on a picnic blanket in a park.",
+      "imageUrl": "https://images.unsplash.com/photo-1715765036065-32539cf43710?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb3VwbGUlMjBwaWNuaWN8ZW58MHx8fHwxNzcwOTMxNDA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple picnic"
+    },
+    {
+      "id": "gallery-5",
+      "description": "A silhouette of a couple against a sunset on the beach.",
+      "imageUrl": "https://images.unsplash.com/photo-1575388104683-e076ee9ccaa0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3VwbGUlMjBzdW5zZXR8ZW58MHx8fHwxNzcwOTk4OTA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple sunset"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A couple's hands intertwined, showing wedding rings.",
+      "imageUrl": "https://images.unsplash.com/photo-1644529282071-eb85ffebdb6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb3VwbGUlMjBoYW5kc3xlbnwwfHx8fDE3NzA5NTkzMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple hands"
+    },
+    {
+      "id": "gallery-7",
+      "description": "A cozy living room with a fireplace and two armchairs.",
+      "imageUrl": "https://images.unsplash.com/photo-1632323187625-7a4e4414338e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb3p5JTIwaG9tZXxlbnwwfHx8fDE3NzA5NTk4MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy home"
+    },
+    {
+      "id": "gallery-8",
+      "description": "A flat lay of travel essentials like a passport and a map.",
+      "imageUrl": "https://images.unsplash.com/photo-1519315868-60d544c31ece?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cmF2ZWwlMjBmbGF0bGF5fGVufDB8fHx8MTc3MTA1MTM3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel flatlay"
+    }
+  ]
+}
